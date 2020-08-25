@@ -19,6 +19,8 @@ ___
 * [Variables](https://github.com/seeren-training/PHP/wiki/04)
 * [Structures](https://github.com/seeren-training/PHP/wiki/05)
 * [Super globales](https://github.com/seeren-training/PHP/wiki/06)
+* [XSS](https://github.com/seeren-training/PHP/wiki/07)
+* [Fichiers](https://github.com/seeren-training/PHP/wiki/08)
 
 ___
 
