@@ -12,7 +12,6 @@ la programmation structurée.
 ___
 
 ## Sommaire
-
 * [Introduction](https://github.com/seeren-training/PHP/wiki/01)
 * [Environnement](https://github.com/seeren-training/PHP/wiki/02)
 * [HTTP](https://github.com/seeren-training/PHP/wiki/03)
@@ -20,8 +19,10 @@ ___
 * [Structures](https://github.com/seeren-training/PHP/wiki/05)
 * [Super globales](https://github.com/seeren-training/PHP/wiki/06)
 * [XSS](https://github.com/seeren-training/PHP/wiki/07)
-* [Fichier](https://github.com/seeren-training/PHP/wiki/08)
-* [Session](https://github.com/seeren-training/PHP/wiki/09)
+* [Regex](https://github.com/seeren-training/PHP/wiki/08)
+* [Fichier](https://github.com/seeren-training/PHP/wiki/09)
+* [Session](https://github.com/seeren-training/PHP/wiki/10)
+* [PDO](https://github.com/seeren-training/PHP/wiki/11)
 
 ___
 
